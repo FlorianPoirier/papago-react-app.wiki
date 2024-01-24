@@ -10,7 +10,7 @@ Then click on top left corner button and then click on **로그인하세요** (C
 
 The login/register page will be available in English.
 
-## Step2: Create application
+## Step 2: Create application
 
 Once you have created your naver account, you need to register your application.
 
